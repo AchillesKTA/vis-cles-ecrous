@@ -1,8 +1,10 @@
 # Vis, clés et écrous
 
-Plugiciel SolidCraft.
+![Vis, clés et écrous](couverture.png)
 
 Référence des clés. Métrique et pouces, tête six pans, clé Allen, Torx, Phillips et Pozidriv. Ne dessine rien.
+
+L'image montre une vis M3 à tête cylindrique : clé Allen 2,5 mm, et l'écrou avec une clé de 5,5 mm.
 
 Version actuelle : 1.0.38
 
