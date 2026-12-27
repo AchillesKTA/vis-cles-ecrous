@@ -1,0 +1,1938 @@
+{
+  "screws": [
+    {
+      "size": "m1.6",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "1,5 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m2",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "1,5 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m2.5",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "2 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m3",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "2,5 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m4",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m5",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "4 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m6",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "5 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m8",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "6 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m10",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "8 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m12",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "10 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m14",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "12 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m16",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "14 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m20",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "17 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m24",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "19 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m30",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "22 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m36",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "27 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m42",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "32 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m48",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "36 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m56",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "41 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m64",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "46 mm",
+      "standard": "ISO 4762"
+    },
+    {
+      "size": "m18",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "14 mm",
+      "standard": "DIN 912"
+    },
+    {
+      "size": "m22",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "17 mm",
+      "standard": "DIN 912"
+    },
+    {
+      "size": "m27",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "19 mm",
+      "standard": "DIN 912"
+    },
+    {
+      "size": "m33",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "24 mm",
+      "standard": "DIN 912"
+    },
+    {
+      "size": "m39",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "27 mm",
+      "standard": "DIN 912"
+    },
+    {
+      "size": "m3",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "2 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m4",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "2,5 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m5",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "3 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m6",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "4 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m8",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "5 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m10",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "6 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m12",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "8 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m14",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "10 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m16",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "10 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m20",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "12 mm",
+      "standard": "ISO 10642"
+    },
+    {
+      "size": "m3",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "2 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m4",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "2,5 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m5",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "3 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m6",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "4 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m8",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "5 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m10",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "6 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m12",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "8 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m16",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "10 mm",
+      "standard": "ISO 7380"
+    },
+    {
+      "size": "m2",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T6",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m2.5",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T8",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m3",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T10",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m4",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T20",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m5",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T25",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m6",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T30",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m8",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T45",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m10",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T50",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m12",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T55",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m14",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T60",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m16",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T70",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m18",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T80",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m20",
+      "drive": "torx",
+      "head": "cylindrique",
+      "key": "T90",
+      "standard": "ISO 14579"
+    },
+    {
+      "size": "m2",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T6",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m2.5",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T8",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m3",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T10",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m3.5",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T15",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m4",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T20",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m5",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T25",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m6",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T30",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m8",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T45",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m10",
+      "drive": "torx",
+      "head": "fraisee",
+      "key": "T50",
+      "standard": "ISO 14581"
+    },
+    {
+      "size": "m2",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T6",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m2.5",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T8",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m3",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T10",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m3.5",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T15",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m4",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T20",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m5",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T25",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m6",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T30",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m8",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T45",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "m10",
+      "drive": "torx",
+      "head": "plate",
+      "key": "T50",
+      "standard": "ISO 14583"
+    },
+    {
+      "size": "n0",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "0,050 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n1",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "1/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n2",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "5/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n3",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "5/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n4",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n5",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n6",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "7/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n8",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "9/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n10",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "5/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1-4",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "5-16",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "1/4 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "3-8",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "5/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "7-16",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1-2",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "5-8",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "1/2 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "3-4",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "5/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "7-8",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3/4 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1",
+      "drive": "sixpans",
+      "head": "cylindrique",
+      "key": "3/4 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n0",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "0,035 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n1",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "0,050 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n2",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "0,050 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n3",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "1/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n4",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "1/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n5",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "5/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n6",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "5/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n8",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "3/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n10",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "1/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n12",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "1/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1-4",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "5/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "5-16",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "3/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "3-8",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "7/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "7-16",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "1/4 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1-2",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "5/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "5-8",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "3/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "3-4",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "1/2 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "7-8",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "9/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1",
+      "drive": "sixpans",
+      "head": "fraisee",
+      "key": "5/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n0",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "0,035 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n1",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "0,050 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n2",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "0,050 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n3",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "1/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n4",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "1/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n5",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "5/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n6",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "5/64 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n8",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "3/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "n10",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "1/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1-4",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "5/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "5-16",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "3/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "3-8",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "7/32 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "7-16",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "1/4 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "1-2",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "5/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "5-8",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "3/8 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "3-4",
+      "drive": "sixpans",
+      "head": "plate",
+      "key": "7/16 po",
+      "standard": "ASME B18.3"
+    },
+    {
+      "size": "m2.5",
+      "drive": "phillips",
+      "head": "cylindrique",
+      "key": "PH1",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m2.5",
+      "drive": "pozidriv",
+      "head": "cylindrique",
+      "key": "PZ1",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m3",
+      "drive": "phillips",
+      "head": "cylindrique",
+      "key": "PH2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m3",
+      "drive": "pozidriv",
+      "head": "cylindrique",
+      "key": "PZ2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m3.5",
+      "drive": "phillips",
+      "head": "cylindrique",
+      "key": "PH2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m3.5",
+      "drive": "pozidriv",
+      "head": "cylindrique",
+      "key": "PZ2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m4",
+      "drive": "phillips",
+      "head": "cylindrique",
+      "key": "PH2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m4",
+      "drive": "pozidriv",
+      "head": "cylindrique",
+      "key": "PZ2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m5",
+      "drive": "phillips",
+      "head": "cylindrique",
+      "key": "PH2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m5",
+      "drive": "pozidriv",
+      "head": "cylindrique",
+      "key": "PZ2",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m6",
+      "drive": "phillips",
+      "head": "cylindrique",
+      "key": "PH3",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m6",
+      "drive": "pozidriv",
+      "head": "cylindrique",
+      "key": "PZ3",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m8",
+      "drive": "phillips",
+      "head": "cylindrique",
+      "key": "PH3",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m8",
+      "drive": "pozidriv",
+      "head": "cylindrique",
+      "key": "PZ3",
+      "standard": "ISO 7048"
+    },
+    {
+      "size": "m1.6",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH0",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m1.6",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ0",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m1.6",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH0",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m1.6",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ0",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m2",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH0",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m2",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ0",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m2",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH0",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m2",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ0",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m2.5",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH1",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m2.5",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ1",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m2.5",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH1",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m2.5",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ1",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m3",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH1",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m3",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ1",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m3",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH1",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m3",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ1",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m3.5",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH2",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m3.5",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ2",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m3.5",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH2",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m3.5",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ2",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m4",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH2",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m4",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ2",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m4",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH2",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m4",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ2",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m5",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH2",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m5",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ2",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m5",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH2",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m5",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ2",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m6",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH3",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m6",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ3",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m6",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH3",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m6",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ3",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m8",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH4",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m8",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ4",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m8",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH4",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m8",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ4",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m10",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH4",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m10",
+      "drive": "pozidriv",
+      "head": "fraisee",
+      "key": "PZ4",
+      "standard": "ISO 7046-1"
+    },
+    {
+      "size": "m10",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH4",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "m10",
+      "drive": "pozidriv",
+      "head": "plate",
+      "key": "PZ4",
+      "standard": "ISO 7045"
+    },
+    {
+      "size": "n0",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH0",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n0",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH0",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n1",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH0",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n1",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH0",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n2",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH1",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n2",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH1",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n3",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH1",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n3",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH1",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n4",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH1",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n4",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH1",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n5",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n5",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n6",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n6",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n8",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n8",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n10",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n10",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH2",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n12",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH3",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "n12",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH3",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "1-4",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH3",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "1-4",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH3",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "5-16",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH4",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "5-16",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH4",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "3-8",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH4",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "3-8",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH4",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "7-16",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH4",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "1-2",
+      "drive": "phillips",
+      "head": "fraisee",
+      "key": "PH4",
+      "standard": "ASME B18.6.3"
+    },
+    {
+      "size": "1-2",
+      "drive": "phillips",
+      "head": "plate",
+      "key": "PH4",
+      "standard": "ASME B18.6.3"
+    }
+  ],
+  "inch_wrench": {
+    "asme-n0": "5/32 po",
+    "asme-n1": "5/32 po",
+    "asme-n2": "3/16 po",
+    "asme-n3": "3/16 po",
+    "asme-n5": "5/16 po",
+    "asme-n4": "1/4 po",
+    "asme-n6": "5/16 po",
+    "asme-n8": "11/32 po",
+    "asme-n10": "3/8 po",
+    "asme-n12": "7/16 po",
+    "asme-1-4": "7/16 po",
+    "asme-5-16": "1/2 po",
+    "asme-3-8": "9/16 po",
+    "asme-7-16": "11/16 po",
+    "asme-1-2": "3/4 po",
+    "asme-9-16": "7/8 po",
+    "asme-5-8": "15/16 po",
+    "asme-3-4": "1 1/8 po",
+    "asme-7-8": "1 5/16 po",
+    "asme-1": "1 1/2 po"
+  },
+  "nuts": [
+    {
+      "id": "iso-m1.6",
+      "title": "M1,6",
+      "standard": "ISO 4032",
+      "across_flats_mm": 3.2,
+      "thickness_mm": 1.3,
+      "thread_mm": 1.6
+    },
+    {
+      "id": "iso-m2",
+      "title": "M2",
+      "standard": "ISO 4032",
+      "across_flats_mm": 4,
+      "thickness_mm": 1.6,
+      "thread_mm": 2.0
+    },
+    {
+      "id": "iso-m2.5",
+      "title": "M2,5",
+      "standard": "ISO 4032",
+      "across_flats_mm": 5,
+      "thickness_mm": 2,
+      "thread_mm": 2.5
+    },
+    {
+      "id": "iso-m3",
+      "title": "M3",
+      "standard": "ISO 4032",
+      "across_flats_mm": 5.5,
+      "thickness_mm": 2.4,
+      "thread_mm": 3.0
+    },
+    {
+      "id": "iso-m3.5",
+      "title": "M3,5",
+      "standard": "ISO 4032",
+      "across_flats_mm": 6,
+      "thickness_mm": 2.8,
+      "thread_mm": 3.5
+    },
+    {
+      "id": "iso-m4",
+      "title": "M4",
+      "standard": "ISO 4032",
+      "across_flats_mm": 7,
+      "thickness_mm": 3.2,
+      "thread_mm": 4.0
+    },
+    {
+      "id": "iso-m5",
+      "title": "M5",
+      "standard": "ISO 4032",
+      "across_flats_mm": 8,
+      "thickness_mm": 4.7,
+      "thread_mm": 5.0
+    },
+    {
+      "id": "iso-m6",
+      "title": "M6",
+      "standard": "ISO 4032",
+      "across_flats_mm": 10,
+      "thickness_mm": 5.2,
+      "thread_mm": 6.0
+    },
+    {
+      "id": "iso-m7",
+      "title": "M7",
+      "standard": "ISO 272",
+      "across_flats_mm": 11.0,
+      "thread_mm": 7.0
+    },
+    {
+      "id": "iso-m8",
+      "title": "M8",
+      "standard": "ISO 4032",
+      "across_flats_mm": 13,
+      "thickness_mm": 6.8,
+      "thread_mm": 8.0
+    },
+    {
+      "id": "iso-m10",
+      "title": "M10",
+      "standard": "ISO 4032",
+      "across_flats_mm": 16,
+      "thickness_mm": 8.4,
+      "thread_mm": 10.0
+    },
+    {
+      "id": "iso-m10-embase",
+      "title": "M10 à embase",
+      "standard": "ISO 272",
+      "across_flats_mm": 15.0,
+      "thread_mm": 10.0
+    },
+    {
+      "id": "iso-m10-din",
+      "title": "M10, ancienne DIN",
+      "standard": "DIN 934",
+      "across_flats_mm": 17.0,
+      "thread_mm": 10.0
+    },
+    {
+      "id": "iso-m12",
+      "title": "M12",
+      "standard": "ISO 4032",
+      "across_flats_mm": 18,
+      "thickness_mm": 10.8,
+      "thread_mm": 12.0
+    },
+    {
+      "id": "iso-m12-din",
+      "title": "M12, ancienne DIN",
+      "standard": "DIN 934",
+      "across_flats_mm": 19.0,
+      "thread_mm": 12.0
+    },
+    {
+      "id": "iso-m14",
+      "title": "M14",
+      "standard": "ISO 4032",
+      "across_flats_mm": 21,
+      "thickness_mm": 12.8,
+      "thread_mm": 14.0
+    },
+    {
+      "id": "iso-m14-din",
+      "title": "M14, ancienne DIN",
+      "standard": "DIN 934",
+      "across_flats_mm": 22.0,
+      "thread_mm": 14.0
+    },
+    {
+      "id": "iso-m16",
+      "title": "M16",
+      "standard": "ISO 4032",
+      "across_flats_mm": 24,
+      "thickness_mm": 14.8,
+      "thread_mm": 16.0
+    },
+    {
+      "id": "iso-m18",
+      "title": "M18",
+      "standard": "ISO 4032",
+      "across_flats_mm": 27,
+      "thickness_mm": 15.8,
+      "thread_mm": 18.0
+    },
+    {
+      "id": "iso-m20",
+      "title": "M20",
+      "standard": "ISO 4032",
+      "across_flats_mm": 30,
+      "thickness_mm": 18,
+      "thread_mm": 20.0
+    },
+    {
+      "id": "iso-m22",
+      "title": "M22",
+      "standard": "ISO 4032",
+      "across_flats_mm": 34,
+      "thickness_mm": 19.4,
+      "thread_mm": 22.0
+    },
+    {
+      "id": "iso-m22-din",
+      "title": "M22, ancienne DIN",
+      "standard": "DIN 934",
+      "across_flats_mm": 32.0,
+      "thread_mm": 22.0
+    },
+    {
+      "id": "iso-m24",
+      "title": "M24",
+      "standard": "ISO 4032",
+      "across_flats_mm": 36,
+      "thickness_mm": 21.5,
+      "thread_mm": 24.0
+    },
+    {
+      "id": "iso-m27",
+      "title": "M27",
+      "standard": "ISO 4032",
+      "across_flats_mm": 41,
+      "thickness_mm": 23.8,
+      "thread_mm": 27.0
+    },
+    {
+      "id": "iso-m30",
+      "title": "M30",
+      "standard": "ISO 4032",
+      "across_flats_mm": 46,
+      "thickness_mm": 25.6,
+      "thread_mm": 30.0
+    },
+    {
+      "id": "iso-m33",
+      "title": "M33",
+      "standard": "ISO 4032",
+      "across_flats_mm": 50,
+      "thickness_mm": 28.7,
+      "thread_mm": 33.0
+    },
+    {
+      "id": "iso-m36",
+      "title": "M36",
+      "standard": "ISO 4032",
+      "across_flats_mm": 55,
+      "thickness_mm": 31,
+      "thread_mm": 36.0
+    },
+    {
+      "id": "iso-m39",
+      "title": "M39",
+      "standard": "ISO 4032",
+      "across_flats_mm": 60,
+      "thickness_mm": 33.4,
+      "thread_mm": 39.0
+    },
+    {
+      "id": "iso-m42",
+      "title": "M42",
+      "standard": "ISO 4032",
+      "across_flats_mm": 65,
+      "thickness_mm": 34,
+      "thread_mm": 42.0
+    },
+    {
+      "id": "iso-m45",
+      "title": "M45",
+      "standard": "ISO 4032",
+      "across_flats_mm": 70,
+      "thickness_mm": 36,
+      "thread_mm": 45.0
+    },
+    {
+      "id": "iso-m48",
+      "title": "M48",
+      "standard": "ISO 4032",
+      "across_flats_mm": 75,
+      "thickness_mm": 38,
+      "thread_mm": 48.0
+    },
+    {
+      "id": "iso-m52",
+      "title": "M52",
+      "standard": "ISO 4032",
+      "across_flats_mm": 80,
+      "thickness_mm": 42,
+      "thread_mm": 52.0
+    },
+    {
+      "id": "iso-m56",
+      "title": "M56",
+      "standard": "ISO 4032",
+      "across_flats_mm": 85,
+      "thickness_mm": 45,
+      "thread_mm": 56.0
+    },
+    {
+      "id": "iso-m60",
+      "title": "M60",
+      "standard": "ISO 4032",
+      "across_flats_mm": 90,
+      "thickness_mm": 48,
+      "thread_mm": 60.0
+    },
+    {
+      "id": "iso-m64",
+      "title": "M64",
+      "standard": "ISO 4032",
+      "across_flats_mm": 95,
+      "thickness_mm": 51,
+      "thread_mm": 64.0
+    },
+    {
+      "id": "asme-n0",
+      "title": "n° 0 (0-80 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 3.97,
+      "thread_mm": 1.52
+    },
+    {
+      "id": "asme-n1",
+      "title": "n° 1 (1-64 UNC, 1-72 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 3.97,
+      "thread_mm": 1.85
+    },
+    {
+      "id": "asme-n2",
+      "title": "n° 2 (2-56 UNC, 2-64 UNF)",
+      "standard": "ASME B18.6.3",
+      "across_flats_mm": 4.78,
+      "thickness_mm": 1.68,
+      "thread_mm": 2.18
+    },
+    {
+      "id": "asme-n3",
+      "title": "n° 3 (3-48 UNC, 3-56 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 4.78,
+      "thread_mm": 2.51
+    },
+    {
+      "id": "asme-n4",
+      "title": "n° 4 (4-40 UNC, 4-48 UNF)",
+      "standard": "ASME B18.6.3",
+      "across_flats_mm": 6.35,
+      "thickness_mm": 2.49,
+      "thread_mm": 2.84
+    },
+    {
+      "id": "asme-n5",
+      "title": "n° 5 (5-40 UNC, 5-44 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 7.92,
+      "thread_mm": 3.18
+    },
+    {
+      "id": "asme-n6",
+      "title": "n° 6 (6-32 UNC, 6-40 UNF)",
+      "standard": "ASME B18.6.3",
+      "across_flats_mm": 7.92,
+      "thickness_mm": 2.9,
+      "thread_mm": 3.51
+    },
+    {
+      "id": "asme-n8",
+      "title": "n° 8 (8-32 UNC, 8-36 UNF)",
+      "standard": "ASME B18.6.3",
+      "across_flats_mm": 8.74,
+      "thickness_mm": 3.3,
+      "thread_mm": 4.17
+    },
+    {
+      "id": "asme-n10",
+      "title": "n° 10 (10-24 UNC, 10-32 UNF)",
+      "standard": "ASME B18.6.3",
+      "across_flats_mm": 9.53,
+      "thickness_mm": 3.3,
+      "thread_mm": 4.83
+    },
+    {
+      "id": "asme-n12",
+      "title": "n° 12 (12-24 UNC, 12-28 UNF)",
+      "standard": "ASME B18.6.3",
+      "across_flats_mm": 11.13,
+      "thickness_mm": 4.09,
+      "thread_mm": 5.49
+    },
+    {
+      "id": "asme-1-4",
+      "title": "1/4 pouce (1/4-20 UNC, 1/4-28 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 11.13,
+      "thickness_mm": 5.74,
+      "thread_mm": 6.35
+    },
+    {
+      "id": "asme-5-16",
+      "title": "5/16 pouce (5/16-18 UNC, 5/16-24 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 12.7,
+      "thickness_mm": 6.93,
+      "thread_mm": 7.94
+    },
+    {
+      "id": "asme-3-8",
+      "title": "3/8 pouce (3/8-16 UNC, 3/8-24 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 14.3,
+      "thickness_mm": 8.56,
+      "thread_mm": 9.53
+    },
+    {
+      "id": "asme-7-16",
+      "title": "7/16 pouce (7/16-14 UNC, 7/16-20 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 17.48,
+      "thickness_mm": 9.78,
+      "thread_mm": 11.11
+    },
+    {
+      "id": "asme-1-2",
+      "title": "1/2 pouce (1/2-13 UNC, 1/2-20 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 19.05,
+      "thickness_mm": 11.38,
+      "thread_mm": 12.7
+    },
+    {
+      "id": "asme-9-16",
+      "title": "9/16 pouce (9/16-12 UNC, 9/16-18 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 22.23,
+      "thickness_mm": 12.6,
+      "thread_mm": 14.29
+    },
+    {
+      "id": "asme-5-8",
+      "title": "5/8 pouce (5/8-11 UNC, 5/8-18 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 23.83,
+      "thickness_mm": 14.2,
+      "thread_mm": 15.88
+    },
+    {
+      "id": "asme-3-4",
+      "title": "3/4 pouce (3/4-10 UNC, 3/4-16 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 28.58,
+      "thickness_mm": 16.89,
+      "thread_mm": 19.05
+    },
+    {
+      "id": "asme-7-8",
+      "title": "7/8 pouce (7/8-9 UNC, 7/8-14 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 33.32,
+      "thickness_mm": 19.71,
+      "thread_mm": 22.23
+    },
+    {
+      "id": "asme-1",
+      "title": "1 pouce (1-8 UNC, 1-12 UNF)",
+      "standard": "ASME B18.2.2",
+      "across_flats_mm": 38.1,
+      "thickness_mm": 22.53,
+      "thread_mm": 25.4
+    }
+  ],
+  "clefs_din": [
+    9.0,
+    12.0,
+    14.0,
+    20.0,
+    23.0,
+    25.0,
+    26.0,
+    28.0
+  ]
+}

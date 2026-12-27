@@ -1,0 +1,26 @@
+{
+    "schema":  1,
+    "id":  "vis-cles-ecrous",
+    "name":  "Vis, clés et écrous",
+    "kind":  "plugin",
+    "version":  "1.0.38",
+    "licence":  "MIT",
+    "min_app_version":  "0.72.0",
+    "summary":  "Référence des clés. Métrique et pouces, tête six pans, clé Allen, Torx, Phillips et Pozidriv. Ne dessine rien.",
+    "description":  "README.md",
+    "category":  "productivity",
+    "tags":  [
+                 "vis",
+                 "cles",
+                 "ecrous"
+             ],
+    "permissions":  [
+                        "commands:document"
+                    ],
+    "files":  [
+                  {
+                      "path":  "vis-cles-ecrous-1.0.38.zip",
+                      "role":  "package"
+                  }
+              ]
+}
